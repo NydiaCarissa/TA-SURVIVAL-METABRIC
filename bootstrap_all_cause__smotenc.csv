@@ -1,0 +1,34 @@
+hipotesis,perbandingan,metrik,selisih,ik95_bawah,ik95_atas,p_boot,bermakna
+H1,Cox: K3 - K1,C Harrell,-0.0007,-0.0175,0.0168,0.514,tidak
+H1,Cox: K3 - K1,C Uno,-0.0065,-0.0233,0.0103,0.745,tidak
+H1,Cox: K3 - K1,IBS,-0.0001,-0.0067,0.0066,0.465,tidak
+H1,RSF: K4 - K2,C Harrell,0.0053,-0.0116,0.022,0.26,tidak
+H1,RSF: K4 - K2,C Uno,0.0065,-0.0097,0.0227,0.209,tidak
+H1,RSF: K4 - K2,IBS,0.0003,-0.0051,0.0056,0.54,tidak
+H2,S1: K2 - K1,C Harrell,0.0229,-0.0009,0.0453,0.031,tidak
+H2,S1: K2 - K1,C Uno,0.0125,-0.0109,0.0344,0.136,tidak
+H2,S1: K2 - K1,IBS,-0.0084,-0.0172,0.0006,0.032,tidak
+H2,S2: K4 - K3,C Harrell,0.0288,0.0032,0.0538,0.011,"YA, lebih baik"
+H2,S2: K4 - K3,C Uno,0.0255,0.0014,0.0503,0.018,"YA, lebih baik"
+H2,S2: K4 - K3,IBS,-0.008,-0.02,0.0029,0.058,tidak
+H1-sens,Cox: K1 - K0c (subtipe),C Harrell,0.0128,0.0007,0.0241,0.019,"YA, lebih baik"
+H1-sens,Cox: K1 - K0c (subtipe),C Uno,0.0083,-0.0051,0.0203,0.105,tidak
+H1-sens,Cox: K1 - K0c (subtipe),IBS,-0.0026,-0.0073,0.0028,0.172,tidak
+H1-sens,RSF: K2 - K0r (subtipe),C Harrell,0.0104,0.0009,0.0197,0.016,"YA, lebih baik"
+H1-sens,RSF: K2 - K0r (subtipe),C Uno,0.0082,-0.0024,0.0181,0.063,tidak
+H1-sens,RSF: K2 - K0r (subtipe),IBS,-0.0035,-0.0068,-0.0003,0.017,"YA, lebih baik"
+H1-sens,Cox: K3 - K0c (subtipe+gen),C Harrell,0.0121,-0.0078,0.0319,0.12,tidak
+H1-sens,Cox: K3 - K0c (subtipe+gen),C Uno,0.0018,-0.0194,0.0214,0.4,tidak
+H1-sens,Cox: K3 - K0c (subtipe+gen),IBS,-0.0027,-0.0107,0.0054,0.258,tidak
+H1-sens,RSF: K4 - K0r (subtipe+gen),C Harrell,0.0157,-0.0032,0.0352,0.045,tidak
+H1-sens,RSF: K4 - K0r (subtipe+gen),C Uno,0.0148,-0.0044,0.0338,0.08,tidak
+H1-sens,RSF: K4 - K0r (subtipe+gen),IBS,-0.0032,-0.0101,0.0036,0.173,tidak
+H1-sens,Cox: K5 - K1 (ringkasan gen),C Harrell,0.0015,-0.0077,0.0119,0.347,tidak
+H1-sens,Cox: K5 - K1 (ringkasan gen),C Uno,-0.0013,-0.0108,0.0087,0.557,tidak
+H1-sens,Cox: K5 - K1 (ringkasan gen),IBS,0.002,-0.0018,0.0057,0.83,tidak
+H1-sens,RSF: K6 - K2 (ringkasan gen),C Harrell,0.0093,-0.0009,0.021,0.042,tidak
+H1-sens,RSF: K6 - K2 (ringkasan gen),C Uno,0.0102,-0.0009,0.0223,0.039,tidak
+H1-sens,RSF: K6 - K2 (ringkasan gen),IBS,-0.0025,-0.0064,0.0012,0.086,tidak
+H1-sens,RSF: K6 - K4 (ringkasan vs individual),C Harrell,0.0041,-0.0101,0.0184,0.296,tidak
+H1-sens,RSF: K6 - K4 (ringkasan vs individual),C Uno,0.0037,-0.0104,0.0168,0.308,tidak
+H1-sens,RSF: K6 - K4 (ringkasan vs individual),IBS,-0.0028,-0.007,0.0015,0.109,tidak

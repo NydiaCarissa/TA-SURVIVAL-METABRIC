@@ -1,0 +1,33 @@
+mode,konfigurasi,metrik,selisih,p,fold_naik
+smotenc,K0c,C Harrell,-0.008,0.5654,2/5
+smotenc,K0c,IBS,0.0214,0.06,5/5
+smotenc,K0r,C Harrell,-0.0037,0.4278,1/5
+smotenc,K0r,IBS,0.0134,0.0332,5/5
+smotenc,K1,C Harrell,-0.0184,0.3784,2/5
+smotenc,K1,IBS,0.0206,0.0387,5/5
+smotenc,K2,C Harrell,0.0028,0.5109,4/5
+smotenc,K2,IBS,0.0109,0.0713,5/5
+smotenc,K3,C Harrell,-0.0299,0.0982,0/5
+smotenc,K3,IBS,0.0238,0.0242,5/5
+smotenc,K4,C Harrell,0.0044,0.4369,4/5
+smotenc,K4,IBS,0.01,0.1707,4/5
+smotenc,K5,C Harrell,-0.0071,0.627,2/5
+smotenc,K5,IBS,0.0042,0.3382,4/5
+smotenc,K6,C Harrell,-0.0024,0.7525,2/5
+smotenc,K6,IBS,0.0046,0.4746,4/5
+smote,K0c,C Harrell,0.0014,0.6367,2/5
+smote,K0c,IBS,0.0195,0.0203,5/5
+smote,K0r,C Harrell,-0.0012,0.5752,2/5
+smote,K0r,IBS,0.012,0.0465,5/5
+smote,K1,C Harrell,0.0061,0.3736,3/5
+smote,K1,IBS,0.0151,0.0956,4/5
+smote,K2,C Harrell,0.0028,0.4568,4/5
+smote,K2,IBS,0.0094,0.0869,5/5
+smote,K3,C Harrell,-0.0159,0.2803,1/5
+smote,K3,IBS,0.0234,0.1391,4/5
+smote,K4,C Harrell,0.0049,0.4318,4/5
+smote,K4,IBS,0.0085,0.1748,4/5
+smote,K5,C Harrell,0.01,0.1058,5/5
+smote,K5,IBS,0.0042,0.5344,3/5
+smote,K6,C Harrell,0.0041,0.5932,4/5
+smote,K6,IBS,0.0011,0.8448,2/5

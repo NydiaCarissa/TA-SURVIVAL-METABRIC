@@ -1,0 +1,34 @@
+hipotesis,perbandingan,metrik,mean,sd,fold_membaik
+H1,Cox: K3 - K1,C Harrell,-0.0069,0.0097,1/5
+H1,Cox: K3 - K1,C Uno,-0.0112,0.0091,1/5
+H1,Cox: K3 - K1,IBS,0.0106,0.0051,0/5
+H1,RSF: K4 - K2,C Harrell,-0.0011,0.0045,1/5
+H1,RSF: K4 - K2,C Uno,-0.0054,0.0109,1/5
+H1,RSF: K4 - K2,IBS,0.007,0.0031,0/5
+H2,S1: K2 - K1,C Harrell,0.0207,0.0069,5/5
+H2,S1: K2 - K1,C Uno,0.0163,0.0042,5/5
+H2,S1: K2 - K1,IBS,-0.0077,0.003,5/5
+H2,S2: K4 - K3,C Harrell,0.0264,0.0137,5/5
+H2,S2: K4 - K3,C Uno,0.0221,0.0139,5/5
+H2,S2: K4 - K3,IBS,-0.0112,0.0043,5/5
+H1-sens,Cox: K1 - K0c (subtipe),C Harrell,-0.004,0.0045,1/5
+H1-sens,Cox: K1 - K0c (subtipe),C Uno,-0.005,0.004,1/5
+H1-sens,Cox: K1 - K0c (subtipe),IBS,0.003,0.0026,1/5
+H1-sens,RSF: K2 - K0r (subtipe),C Harrell,0.0033,0.0049,4/5
+H1-sens,RSF: K2 - K0r (subtipe),C Uno,0.0021,0.005,4/5
+H1-sens,RSF: K2 - K0r (subtipe),IBS,-0.0007,0.0021,2/5
+H1-sens,Cox: K3 - K0c (subtipe+gen),C Harrell,-0.0109,0.0135,1/5
+H1-sens,Cox: K3 - K0c (subtipe+gen),C Uno,-0.0162,0.0117,1/5
+H1-sens,Cox: K3 - K0c (subtipe+gen),IBS,0.0135,0.0069,0/5
+H1-sens,RSF: K4 - K0r (subtipe+gen),C Harrell,0.0022,0.0067,3/5
+H1-sens,RSF: K4 - K0r (subtipe+gen),C Uno,-0.0033,0.0125,2/5
+H1-sens,RSF: K4 - K0r (subtipe+gen),IBS,0.0064,0.0038,0/5
+H1-sens,Cox: K5 - K1 (ringkasan gen),C Harrell,0.002,0.0082,3/5
+H1-sens,Cox: K5 - K1 (ringkasan gen),C Uno,0.0006,0.0075,3/5
+H1-sens,Cox: K5 - K1 (ringkasan gen),IBS,0.0001,0.003,2/5
+H1-sens,RSF: K6 - K2 (ringkasan gen),C Harrell,0.0084,0.0068,4/5
+H1-sens,RSF: K6 - K2 (ringkasan gen),C Uno,0.0067,0.0072,4/5
+H1-sens,RSF: K6 - K2 (ringkasan gen),IBS,-0.0021,0.0023,4/5
+H1-sens,RSF: K6 - K4 (ringkasan vs individual),C Harrell,0.0095,0.007,5/5
+H1-sens,RSF: K6 - K4 (ringkasan vs individual),C Uno,0.012,0.0072,5/5
+H1-sens,RSF: K6 - K4 (ringkasan vs individual),IBS,-0.0091,0.0019,5/5
